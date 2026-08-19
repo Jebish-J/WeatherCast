@@ -1,0 +1,284 @@
+/* =========================
+   CURRENT WEATHER
+========================= */
+
+.current-weather {
+    display: flex;
+
+    justify-content: center;
+    align-items: stretch;
+
+    width: 100%;
+
+    gap: 90px;
+
+    margin-bottom: 25px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   COMMON WEATHER CARD
+========================= */
+
+.current-weather > .card {
+    padding: 2rem;
+}
+
+
+/* =========================
+   LEFT CARD
+========================= */
+
+.left-card {
+    display: flex;
+
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    max-width: 400px;
+
+    min-width: 0;
+
+    gap: 30px;
+
+
+    box-sizing: border-box;
+}
+
+
+/* Temperature */
+
+.current-weather .temp {
+    margin-top: 10px;
+
+    font-size: 3.2rem;
+}
+
+
+/* Weather image */
+
+.current-weather img {
+    width: 80px;
+
+    max-width: 100%;
+}
+
+
+/* Paragraphs */
+
+.current-weather p {
+    margin: 6px 0;
+
+    font-size: 1.05rem;
+}
+
+
+/* Condition */
+
+.condition {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    flex-shrink: 0;
+
+    flex: 1;
+
+    min-width: 0;
+   
+}
+
+.condition img {
+    width: 75px;
+}
+
+.condition-text {
+    margin-top: 8px;
+    font-size: 1.4rem;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+
+/* =========================
+   RIGHT CARD
+========================= */
+
+.right-card {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    width: 100%;
+    max-width: 350px;
+
+    min-width: 0;
+
+    padding: 2rem;
+
+    box-sizing: border-box;
+}
+
+
+/* Detail row */
+
+.detail-item {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    width: 100%;
+
+    gap: 15px;
+
+    margin-bottom: 1.5rem;
+
+    font-size: 1.1rem;
+
+    box-sizing: border-box;
+}
+
+.detail-item:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Detail label */
+
+.detail-label {
+    color: #d2d2d2;
+}
+
+
+/* Detail value */
+
+.detail-value {
+    text-align: right;
+
+    white-space: nowrap;
+}
+
+.detail-value small {
+    color: #ffffff;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+    .current-weather {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+    }
+
+    .left-card,
+    .right-card {
+        width: 100%;
+
+        max-width: 600px;
+    }
+
+    .current-weather > .card {
+        padding: 1.5rem;
+    }
+
+    .current-weather .temp {
+        font-size: 2.8rem;
+    }
+
+    .detail-item {
+        font-size: 1rem;
+
+        margin-bottom: 1rem;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .current-weather {
+        width: 100%;
+
+        gap: 15px;
+
+        margin-bottom: 20px;
+    }
+
+    .left-card,
+    .right-card {
+        width: 100%;
+
+        max-width: 100%;
+
+        padding: 1.1rem !important;
+    }
+
+
+    /* Current weather left card */
+
+    .left-card {
+        flex-direction: row;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 10px;
+    }
+
+    .current-weather .temp {
+        font-size: 2.4rem;
+    }
+
+    .current-weather p {
+        font-size: 0.9rem;
+    }
+
+    .condition img {
+        width: 60px;
+    }
+
+    .condition-text {
+        font-size: 1.2rem;
+    }
+
+
+    /* Right card */
+
+    .detail-item {
+        font-size: 0.9rem;
+
+        margin-bottom: 1rem;
+
+        gap: 8px;
+    }
+
+    .detail-value {
+        text-align: right;
+    }
+}

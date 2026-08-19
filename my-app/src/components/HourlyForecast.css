@@ -1,0 +1,197 @@
+/* =========================
+   HOURLY FORECAST
+========================= */
+
+.hourly-container {
+    display: flex;
+
+    width: 100%;
+    max-width: 100%;
+
+    gap: 12px;
+
+    padding: 1rem;
+
+    margin-bottom: 25px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    box-sizing: border-box;
+
+    border-radius: 16px;
+
+    scroll-behavior: smooth;
+
+    -webkit-overflow-scrolling: touch;
+
+     overscroll-behavior: contain;
+}
+
+
+/* Hour card */
+
+.hour-card {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 80px;
+
+    flex-shrink: 0;
+
+    padding: 12px 10px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border-radius: 12px;
+
+    backdrop-filter: blur(8px);
+
+    box-sizing: border-box;
+}
+
+
+/* Time */
+
+.hour-time {
+    font-size: 0.9rem;
+
+    margin-bottom: 8px;
+
+    white-space: nowrap;
+}
+
+
+/* Weather icon */
+
+.hour-icon {
+    width: 45px;
+    height: 45px;
+
+    margin: 4px auto;
+}
+
+
+/* Temperature */
+
+.hour-temp {
+    font-size: 1rem;
+
+    margin-top: 4px;
+}
+
+
+/* Rain chance */
+
+.hour-rain {
+    font-size: 0.85rem;
+
+    margin-top: 6px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+.hourly-container::-webkit-scrollbar {
+    height: 7px;
+}
+
+.hourly-container::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+}
+
+.hourly-container::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+    .hourly-container {
+        gap: 10px;
+
+        padding: 0.8rem;
+
+        margin-bottom: 20px;
+    }
+
+    .hour-card {
+        min-width: 82px;
+
+        padding: 10px 8px;
+    }
+
+    .hour-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .hour-time,
+    .hour-temp {
+        font-size: 0.85rem;
+    }
+
+    .hour-rain {
+        font-size: 0.78rem;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .hourly-container {
+        width: 100%;
+
+        gap: 8px;
+
+        padding: 0.7rem;
+    }
+
+    .hour-card {
+        min-width: 72px;
+
+        padding: 8px 6px;
+    }
+
+    .hour-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .hour-time {
+        font-size: 0.78rem;
+    }
+
+    .hour-temp {
+        font-size: 0.85rem;
+    }
+
+    .hour-rain {
+        font-size: 0.7rem;
+    }
+
+    .hourly-container::-webkit-scrollbar {
+        height: 5px;
+    }
+}
