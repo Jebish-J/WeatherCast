@@ -28,8 +28,8 @@ const Searchbar = ({ onSearch }) => {
 
     const timer = setTimeout(() => {
         fetch(
-            `http://localhost:5000/api/search?query=${encodeURIComponent(city)}`
-        )
+  `https://weathercast-2yzq.onrender.com/api/search?query=${encodeURIComponent(city)}`
+)
             .then((response) => response.json())
             .then((data) => {
                 setSuggestions(data);

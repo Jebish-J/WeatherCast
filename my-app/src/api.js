@@ -1,6 +1,6 @@
 export const getWeatherData = async (cityName) => {
     const response = await fetch(
-        `http://localhost:5000/api/weather?city=${encodeURIComponent(cityName)}`
+        `https://weathercast-2yzq.onrender.com/api/weather?city=${encodeURIComponent(cityName)}`
     );
 
     const data = await response.json();
